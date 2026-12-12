@@ -35,7 +35,7 @@ A full-stack e-commerce application using React, Node.js, Express, PostgreSQL, a
 ### [DSA Journey](https://github.com/2021331100/DSA_Journey)
 A C++ practice repository focused on data structures, algorithms, and coding interview preparation.
 
-### [Portfolio](https://2021331100.github.io/portfolio-/)
+### [Portfolio](https://2021331100.github.io/new_portfolio/)
 My personal portfolio and project overview.
 
 ## Currently Improving
@@ -49,7 +49,7 @@ My personal portfolio and project overview.
 
 - [LinkedIn](https://www.linkedin.com/in/sagorpaul100)
 - [GitHub](https://github.com/2021331100)
-- [Portfolio](https://2021331100.github.io/portfolio-/)
+- [Portfolio](https://2021331100.github.io/new_portfolio/)
 
 ---
 
