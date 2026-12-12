@@ -19,6 +19,9 @@ I am a final-year Computer Science student focused on building backend applicati
 
 ## Selected Projects
 
+### [SARDAR OPS AI](https://github.com/2021331100/sardar-ops-ai) — AI Builders Hackathon 2026 (team lead)
+A bounded AI incident commander for a microservice mesh. It detects real SLO burn, attributes it to a specific change with evidence (or declines when evidence is missing), proposes the smallest safe fix through a deterministic safety chain with human approval, and verifies recovery. Python, FastAPI, Node.js.
+
 ### [Secure Notes REST API](https://github.com/2021331100/Assignment-Noteapp)
 A role-based note-taking API built with Node.js, Express.js, MongoDB, and Mongoose. Includes JWT authentication, password hashing, note ownership checks, admin routes, pagination, indexes, and API tests.
 
