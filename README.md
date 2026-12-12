@@ -2,7 +2,7 @@
 
 ### Junior Backend Developer | Node.js · Express.js · Python · FastAPI
 
-I am a final-year Computer Science student focused on building backend applications, REST APIs, and database-backed systems. I enjoy solving practical engineering problems and improving software reliability, security, and maintainability.
+I am a final-semester Computer Science student focused on building backend applications, REST APIs, and database-backed systems. I enjoy solving practical engineering problems and improving software reliability, security, and maintainability.
 
 - Building REST APIs with Node.js, Express.js, Python, and FastAPI
 - Working with PostgreSQL and MongoDB
